@@ -1,7 +1,6 @@
 # RRPS02
 Лабораторна робота №1 з РРПС
-[https://media.ztu.edu.ua/wp-content/uploads/2020/02/Group-6-1-
-1536x465.png](https://media.ztu.edu.ua/wp-content/uploads/2020/02/Group-6-1.png)
+![Image alt](https://media.ztu.edu.ua/wp-content/uploads/2020/02/Group-6-1.png)
 Виконання лабораторної роботи передбачає вивчення прийомів
 роботи з системою контролю версій Git:
 ● створення віддаленого репозиторію;
